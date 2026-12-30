@@ -1,0 +1,13 @@
+name: "abandoned-plugin-ma-radar"
+description: "Score any WordPress.org plugin slug for active installs, staleness & micro-SaaS M&A opportunity."
+inputs:
+  slug:
+    description: "Target slug to inspect"
+    required: true
+    default: "classic-editor"
+runs:
+  using: "composite"
+  steps:
+    - name: Run abandoned-plugin-ma-radar CLI
+      shell: bash
+      run: python "${{ github.action_path }}/cli.py" "${{ inputs.slug }}"
