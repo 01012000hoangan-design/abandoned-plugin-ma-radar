@@ -2,7 +2,7 @@
 
 > Daily WordPress, VS Code & OpenVSX stale/abandoned plugin M&A acquisition radar (0% PII) + zero-dep plugin telemetry CLI & GitHub Action.
 
-**Last sample refresh:** `2026-12-30` • **Runtime:** `0%` AI deterministic • **Privacy:** `0%` personal PII (public registries only)
+**Last sample refresh:** `2026-12-31` • **Runtime:** `0%` AI deterministic • **Privacy:** `0%` personal PII (public registries only)
 
 ---
 
