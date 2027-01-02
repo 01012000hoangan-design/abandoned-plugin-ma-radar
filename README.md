@@ -1,6 +1,6 @@
 # abandoned-plugin-ma-radar
 
-> Daily WordPress, VS Code & OpenVSX stale/abandoned plugin M&A acquisition radar (0% PII) + zero-dep plugin telemetry CLI & GitHub Action.
+> AveraField · PluginWatch — Daily WordPress, VS Code & OpenVSX stale/abandoned plugin M&A radar (0% PII) + zero-dep plugin telemetry CLI & Action.
 
 **Last sample refresh:** `2027-01-02` • **Runtime:** `0%` AI deterministic • **Privacy:** `0%` personal PII (public registries only)
 
