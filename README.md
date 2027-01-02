@@ -10,7 +10,7 @@
 
 - **Live Web Scanner & Excel Workbench:** [https://af-plugin-ma-radar.pages.dev/](https://af-plugin-ma-radar.pages.dev/)
 - **1-Click Free 5-Row Excel `.CSV`:** [Download Sample CSV →](https://vn-english-api-mcp.autofactory-radar.workers.dev/v1/exports/csv?site=05&mode=free)
-- **Fresh 20-Row Dataset Mirror (auto-updated nightly):** [`data/sample_20_rows.csv`](./data/sample_20_rows.csv)
+- **Fresh 5-Row Dataset Mirror (auto-updated nightly):** [`data/sample_5_rows.csv`](./data/sample_5_rows.csv)
 
 ## Zero-Dependency Python CLI (`Python 3.10+`, stdlib only)
 
